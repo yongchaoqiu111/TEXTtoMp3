@@ -10,6 +10,13 @@
 - 🌐 **在线服务** - 调用 Microsoft Edge TTS 云端服务，音质优秀
 - 💻 **轻量级** - 程序小巧，启动迅速
 
+## 立即下载
+
+**推荐下载打包好的可执行文件，无需安装 Python，开箱即用！**
+
+- 🖥️ **TTS文本转MP3转换器.exe** - [点击下载](https://github.com/yongchaoqiu111/TEXTtoMp3/raw/main/releases/TTS文本转MP3转换器.exe)
+-  **TTS文本转MP3转换器.rar** - [点击下载](https://github.com/yongchaoqiu111/TEXTtoMp3/raw/main/releases/TTS文本转MP3转换器.rar)
+
 ## 功能特性
 
 - ✅ 支持多种语言：中文、英文、西班牙语、日语
